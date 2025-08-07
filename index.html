@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Spotify Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Spotify</h2>
+      <ul>
+        <li>🏠 Home</li>
+        <li>🔍 Search</li>
+        <li>📚 Your Library</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <h1>Welcome, Imdad 🎧</h1>
+      <div class="albums-grid" id="albums-grid">
+  <!-- Cards will be inserted by JavaScript -->
+</div>
+        <!-- Duplicate album cards as needed -->
+      </div>
+    </main>
+
+    <!-- Footer Player -->
+    <footer class="player">
+      <p>Now Playing: <span id="now-playing">Nothing</span></p>
+      <button id="play-toggle">▶️</button>
+    </footer>
+  </div>
+
+  <script src="spotify.js"></script>
+</body>
+</html>
